@@ -1,32 +1,27 @@
-function handleSubmit(e) {
-e.preventDefault();
+function handleSubmit(e)
+{
+    e.preventDefault();
 
+    let Email=document.getElementById("email").value.trim();
+    let Password=document.getElementById("password").value.trim();
+    console.log("Email"+Email);
 
-const Email=document.getElementById('email').value.trim();
-const Password=document.getElementById('password').value.trim();
-const ConfirmPassword=document.getElementById('confirm_password').value.trim();
-    
-    
-    if(Email===""){
-        alert("Email is required!");
+    if(Email === "")
+    {
+        alert("Enter email please !");
         return
     }
-    if(Password===""){
-        alert("Password is required!");
-        return
-    }       
-    if(ConfirmPassword===""){
-        alert("Confirm Password is required!");
+    if(Password === "")
+    {
+        alert("Enter Password please !");
         return
     }
 
-
-
-    if (Password !== ConfirmPassword) {
-        alert("Passwords do not match!");
+    if(Password.length<6)
+    {
+        alert("Create with a new password");
         return
-    } 
+    }
 
-    alert('Logged In Succesfully');
+    alert("Account Created Successfully !");
 }
-

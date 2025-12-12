@@ -9,23 +9,26 @@
 </head>
 
 <body>
-  <div class="Signin_container">
-    <div class="Signin_content">
-      <div class="form_group">
-        <form action="#" class="form" onsubmit="handleSubmit(event)">
-          <h2 class="form_title">Sign In</h2>
-          <label for="email" class="form_label">Email</label>
-          <input type="email" id="email" class="form_input" placeholder="Enter your email">
-          <label for="password" class="form_label">Password</label>
-          <input type="password" id="password" class="form_input" placeholder="Enter your password">
-          <label for="confirm_password" class="form_label">Confirm Password</label>
-          <input type="password" id="confirm_password" class="form_input" placeholder="Confirm your password">
-          <button type="submit" class="form_button">Sign In</button>
-        </form>
-      </div>
+<div class="container">
+        <div class="form_head">
+          <p class="bold_head">Back to your digital life</p>
+          <p class="light_head">Choose one of the option to go</p>
+        </div>
 
-    </div>
-  </div>
+        <form onsubmit="handleSubmit(event)" class="Form">
+              <input type="email" placeholder="Enter Your Email" class="one" id="email" >
+              <br>
+              <input type="password" placeholder="Enter Your Password" class="one" id="password">
+              <div class="light_description">Or continue with</div>
+              <div class="links">
+              <div class="google link"><img src="Assets/300221.png" alt="Error" style="width:25px;height: 25px;padding-top:8px;"></div>
+              <div class="facebook link"><img src="Assets/facebook.png" alt="Error" style="width:25px;height: 25px;padding-top: 8px;"></div>
+              <div class="apple link"><img src="Assets/apple-logo.png" alt="Error" style="width:25px;height: 25px;padding-top:8px;"></div>
+              </div>
+              <button type="submit" class="two">Login</button>
+        </form>
+
+</div>    
 
 
 
